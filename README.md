@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Muhammad Nooh S 👋
 
-<!--
-**nooh-tech/nooh-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering Graduate | Software Development | CRM | AI/ML
 
-Here are some ideas to get you started:
+I'm an Electronics and Communication Engineering graduate from PSNA College of Engineering and Technology, India, with practical experience in full-stack development and HubSpot CRM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building software solutions, exploring business automation, and applying technology to solve real-world problems.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java, SQL
+- **Web Technologies:** HTML, CSS, Bootstrap
+- **CRM:** HubSpot CRM
+- **Areas of Interest:** Backend Development, CRM Systems, Business Automation, Machine Learning
+
+### 💼 Experience
+
+**Full Stack Development Intern — EDGE MATRIX**
+- One year of internship experience in full-stack development.
+
+**HubSpot CRM Intern — ADETIVE**
+- Three months of internship experience with HubSpot CRM.
+
+### 🚀 Featured Project
+
+**Hybrid CNN-XGBoost Framework for Leukaemia Detection**
+
+An academic project exploring the application of machine learning, deep learning and image processing for leukaemia detection.
+
+[Project Repository](#)
+
+### 🎓 Education
+
+**B.E. Electronics and Communication Engineering**  
+PSNA College of Engineering and Technology, India  
+Graduated: 2026
+
+### 📫 Connect With Me
+
+- **Email:** muhammadnoohs2@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/muhammad-nooh-s-2065b0269/
+- **GitHub:** [Add GitHub Profile]
+
+I'm always interested in learning, building projects and connecting with people in technology.
