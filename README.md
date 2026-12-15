@@ -19,7 +19,7 @@ I'm interested in building software solutions, exploring business automation, an
 - Six month of internship experience in full-stack development.
 
 **HubSpot CRM Intern — ADETIVE**
-- Three months of internship experience with HubSpot CRM.
+- Six months of internship experience with HubSpot CRM.
 
 ### 🚀 Featured Project
 
