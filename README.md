@@ -39,6 +39,6 @@ Graduated: 2026
 
 - **Email:** muhammadnoohs2@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/muhammad-nooh-s-2065b0269/
-- **GitHub:** [Add GitHub Profile]
+- **GitHub:** https://github.com/nooh-tech
 
 I'm always interested in learning, building projects and connecting with people in technology.
