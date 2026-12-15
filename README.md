@@ -16,7 +16,7 @@ I'm interested in building software solutions, exploring business automation, an
 ### 💼 Experience
 
 **Full Stack Development Intern — EDGE MATRIX**
-- One year of internship experience in full-stack development.
+- Six month of internship experience in full-stack development.
 
 **HubSpot CRM Intern — ADETIVE**
 - Three months of internship experience with HubSpot CRM.
